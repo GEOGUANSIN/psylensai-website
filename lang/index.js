@@ -21,6 +21,9 @@ i18n.init({
             plainorm: 'Plainorm',
             about: 'About'
         },
+        banner: {
+            text: 'The third generation of Normcode is in development'
+        },
         hero: {
             title: 'The working language for AI agents',
             subtitle: 'NormCode lets you break down and constrain AI agent behavior — step by step, in readable, structured syntax. Build agent workflows that are truly your own.',
@@ -175,6 +178,9 @@ i18n.init({
             demo: '演示',
             plainorm: '朴诺',
             about: '关于'
+        },
+        banner: {
+            text: '第三代 Normcode 正在开发中'
         },
         hero: {
             title: 'AI智能体的工作语言',

@@ -125,6 +125,15 @@
         const navEl = navTemp.querySelector('.site-nav');
         document.body.insertBefore(navEl, document.body.firstChild);
 
+        if (isHome) {
+            const banner = document.createElement('a');
+            banner.className = 'dev-banner';
+            banner.href = base + 'plainorm/index.html';
+            banner.innerHTML = '<span data-i18n="banner.text">第三代 Normcode 正在开发中</span><span class="dev-banner-arrow" aria-hidden="true">→</span>';
+            navEl.insertAdjacentElement('afterend', banner);
+            document.body.classList.add('has-dev-banner');
+        }
+
         // Insert footer (if a <footer> placeholder or end of body)
         const existingFooter = document.querySelector('footer');
         if (!existingFooter) {
