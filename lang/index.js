@@ -18,6 +18,7 @@ i18n.init({
             compilation: 'Compilation',
             examples: 'Examples',
             demo: 'Demo',
+            plainorm: 'Plainorm',
             about: 'About'
         },
         hero: {
@@ -142,7 +143,8 @@ i18n.init({
                 desc: 'I want to learn how it works.',
                 link1: 'Read the syntax (3 symbols)',
                 link2: 'Browse examples',
-                link3: 'Understand compilation'
+                link3: 'Understand compilation',
+                link4: 'Read the Plainorm blueprint'
             },
             build: {
                 title: 'Build something',
@@ -171,6 +173,7 @@ i18n.init({
             compilation: '编译流程',
             examples: '示例',
             demo: '演示',
+            plainorm: '朴诺',
             about: '关于'
         },
         hero: {
@@ -295,7 +298,8 @@ i18n.init({
                 desc: '我想了解它是如何工作的。',
                 link1: '阅读语法（3个符号）',
                 link2: '浏览示例',
-                link3: '了解编译过程'
+                link3: '了解编译过程',
+                link4: '阅读 Plainorm 朴诺蓝图'
             },
             build: {
                 title: '开始构建',

@@ -85,6 +85,7 @@
                             </div>
                         </div>
                         <a href="${base}demo/index.html" class="${demoActive}" data-i18n="nav.demo">Demo</a>
+                        <a href="${base}plainorm/index.html" data-i18n="nav.plainorm">Plainorm</a>
                         <a href="${base}about.html" class="${aboutActive}" data-i18n="nav.about">About</a>
                         <div class="lang-switcher">
                             <button class="lang-btn${storedLang === 'en' ? ' active' : ''}" data-lang="en">EN</button>
